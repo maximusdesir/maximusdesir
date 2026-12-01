@@ -8,7 +8,7 @@ Focused on AI/ML and building tools for real-world problems.
 [Engage Eight](https://github.com/maximusdesir/engage-eight) · [demo](https://engage-eight.pages.dev)\
 Pre-snap run/pass prediction and opponent scouting for football. LightGBM on 173K NFL plays from 2019 to 2023, 69.7% accuracy on a time split, calibrated probabilities. Python and TypeScript, deployed, with CI.
 
-[Food-Tracker](https://github.com/maximusdesir/food-tracker)
+[Food-Tracker](https://github.com/maximusdesir/food-tracker)\
 Claude MCP for tracking calories and getting rough estimates on macro/micronutrients.
 
 [health-dashboard](https://github.com/maximusdesir/health-dashboard)\
