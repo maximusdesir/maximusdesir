@@ -17,12 +17,6 @@ Claude Code commands that turn WHOOP, Withings, and Hevy data into daily and wee
 [obsidian-conceptual-notes](https://github.com/maximusdesir/obsidian-conceptual-notes)\
 My note-taking system, and a Scriptable script that clips Spotify podcasts into it.
 
-### Stack
-
-Python · Java · TypeScript · JavaScript · SQL\
-LightGBM · scikit-learn · pandas · NumPy · Jupyter\
-Git · Docker · Linux · GitHub Actions
-
 ### Now
 
 Studying ML fundamentals and finishing finals.\
