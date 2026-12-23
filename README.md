@@ -1,7 +1,7 @@
 # Maximus Desir
 
 Computer science and student athlete at The Catholic University of America.
-Focused on AI/ML and building tools for real-world problems.
+Focused on AI/ML.
 
 ### Work
 
