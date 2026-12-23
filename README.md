@@ -19,7 +19,7 @@ My note-taking system, and a Scriptable script that clips Spotify podcasts into 
 
 ### Now
 
-Studying ML fundamentals and finishing finals.\
+Studying ML fundamentals and working on projects.
 Open to Summer 2027 internships in ML and software engineering.
 
 <sub>desirmaximus@gmail.com · [LinkedIn](https://www.linkedin.com/in/maximusdesir)</sub>
